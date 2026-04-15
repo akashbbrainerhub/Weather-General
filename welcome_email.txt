@@ -1,0 +1,2 @@
+Welcome render_deploy! Your email arjun@gmail.com has been registered successfully.
+Welcome admin! Your email admin@gmail.com has been registered successfully.
